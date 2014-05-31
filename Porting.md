@@ -14,7 +14,7 @@ You may have to edit the [virtual keys picture](https://github.com/Grarak/androi
 
 Now you have to decide what boot method you want to use.
 
-One Kernel
-Use one kernel that handles everything. This requires that your kernel supports all ROMs you want to multi boot.\n
-Two Kernel
-Kexec Hardboot
+**ONE KERNEL**
+Use one kernel that handles everything. This requires that your kernel supports all ROMs you want to multi boot.
+**TWO KERNELS**
+**KEXEC HARDBOOT**
