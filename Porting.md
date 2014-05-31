@@ -9,6 +9,5 @@ Every device is different, please try to adapt my assignments to your phone.
 * Compiling recoveries
 
 ### Recovery
-Your first step is to compile the RomSwitcher Recovery for your phone (I would recommend to use CyanogenMod's sources).
-https://github.com/Grarak/android_bootable_recovery
-You may have to edit the virtual keys picture (https://github.com/Grarak/android_bootable_recovery/blob/cm-11.0/res/images/virtual_keys.png) to avoid resolution problems.
+Your first step is to compile the [RomSwitcher Recovery](https://github.com/Grarak/android_bootable_recovery) for your phone (I would recommend to use CyanogenMod's sources).
+You may have to edit the [virtual keys picture](https://github.com/Grarak/android_bootable_recovery/blob/cm-11.0/res/images/virtual_keys.png) to avoid resolution problems.
