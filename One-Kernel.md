@@ -7,3 +7,8 @@ Now merge the ramdisks of your compiled recovery and your boot ramdisk.
 * **/res** images, keys and also move the etc of recovery ramdisk in there (explanation later)
 * **/sbin** replace entire sbin folder with recovery one
 * **/tmp** create it
+
+Then create an **init** script in /sbin folder. For example: https://github.com/Grarak/RomSwitcher-i9500/blob/master/boot.img-ramdisk/sbin/init
+
+The first line of this script is to define the busybox location which is /sbin/busybox (copied from recovery ramdisk) (you can move busybox anywhere you want to). The next line where you have to pay attention is the one with mknod and mount command. These lines initialize the partitions of your phone. We need /system and /data partition.
+> fff
