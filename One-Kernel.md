@@ -31,3 +31,8 @@ The final step is to modify the ramdisk of your ROM. Open the init.*.rc file (us
 > **exec /sbin/ext/mount_partitions.sh**
 
 > setprop ro.crypto.fuse_sdcard true
+
+Actually that's it. You can test it by editing **/data/media/.rom**.
+
+ROM 2
+> echo 2 > /data/media/.rom
