@@ -20,4 +20,6 @@ Use one kernel that handles everything. This requires that your kernel supports 
 
 **TWO KERNELS**
 
+That's the easiest method to multiboot your device. You just have to create one kernel which handles all separated ROMs (ROM 2, ROM 3, ROM 4, etc.). But why it's called **TWO KERNELS**? Actually your own created kernel image is the second kernel. The first kernel, which RomSwitcher will grab for you, is only the kernel of the default/first ROM. Everything you switch between separated ROMs and default ROM RomSwitcher will overwrite your boot partition.
+
 **KEXEC HARDBOOT**
