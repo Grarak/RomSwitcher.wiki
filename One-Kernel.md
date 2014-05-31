@@ -24,4 +24,8 @@ Now copy **init.rc** and **default.prop** from recovery ramdisk to **/res/recove
 
 Copy https://github.com/Grarak/RomSwitcher-i9500/blob/master/boot.img-ramdisk/sbin/ext/mount_partitions.sh and https://github.com/Grarak/RomSwitcher-i9500/blob/master/boot.img-ramdisk/sbin/ext/romswitcher.sh to **/sbin/ext** as well.
 
-The final step is to modify the ramdisk of your ROM. Open the init.*.rc file (usually it's init.<board>.rc) which mounts the partitions of your device and exec /sbin/ext/mount_partitions.sh after mounting the fstab.
+The final step is to modify the ramdisk of your ROM. Open the init.*.rc file (usually it's init.<board>.rc) which mounts the partitions of your device and exec /sbin/ext/mount_partitions.sh after mounting the stab. For example:
+
+> on fs
+    mount_all /fstab.universal5410
+    exec /sbin/ext/mount_partitions.sh
