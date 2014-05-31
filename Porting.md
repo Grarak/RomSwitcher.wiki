@@ -7,3 +7,7 @@ Every device is different, please try to adapt my assignments to your phone.
 * How ramdisks work
 * How busybox works
 * Compiling recoveries
+
+### Recovery
+Your first step is to compile the RomSwitcher Recovery for your phone (I would recommend to use CyanogenMod's sources).
+https://github.com/Grarak/android_bootable_recovery
