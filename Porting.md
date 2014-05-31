@@ -17,6 +17,7 @@ Now you have to decide what boot method you want to use.
 **ONE KERNEL**
 
 Use one kernel that handles everything. This requires that your kernel supports all ROMs you want to multi boot.
+
 **TWO KERNELS**
 
 **KEXEC HARDBOOT**
