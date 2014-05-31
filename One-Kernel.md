@@ -11,6 +11,11 @@ Now merge the ramdisks of your compiled recovery and your boot ramdisk.
 Then create an **init** script in /sbin folder. For example: https://github.com/Grarak/RomSwitcher-i9500/blob/master/boot.img-ramdisk/sbin/init
 
 The first line of this script is to define the busybox location which is /sbin/busybox (copied from recovery ramdisk) (you can move busybox anywhere you want to). The next line where you have to pay attention is the one with mknod and mount command. These lines initialize the partitions of your phone. We need /system and /data partition.
+
 > mknod /dev/block/mmcblk0p9 b x y
 
 You can get x y from /proc/partitions or install [Partition Table](https://play.google.com/store/apps/details?id=com.cls.partition)
+
+I think the rest of the script is pretty clear. After writing your own **init** script, create a symlink in root path of ramdisk. That symlink should link to /sbin/init. Please create it like this:
+
+> ln -s sbin/init init
