@@ -28,4 +28,6 @@ The final step is to modify the ramdisk of your ROM. Open the init.*.rc file (us
 
 > mount_all /fstab.universal5410
 
-> exec /sbin/ext/mount_partitions.sh
+> **exec /sbin/ext/mount_partitions.sh**
+
+> setprop ro.crypto.fuse_sdcard true
