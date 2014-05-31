@@ -16,7 +16,7 @@ Now you have to decide what boot method you want to use.
 
 **ONE KERNEL**
 
-Use one kernel that handles everything. This requires that your kernel supports all ROMs you want to multi boot.
+Use one kernel that handles everything. This requires that your kernel supports all ROMs you want to multi boot. [Let's start](https://github.com/Grarak/RomSwitcher/wiki/One-Kernel)
 
 **TWO KERNELS**
 
