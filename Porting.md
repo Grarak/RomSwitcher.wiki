@@ -1,5 +1,5 @@
 ### Preposition
-This guide is **NOT** a generic guide. Please try to adapt my assignments to your device.
+Every device is different, please try to adapt my assignments to your phone.
 
 ### Requirement
 * Basic knowledge in sh/bash
