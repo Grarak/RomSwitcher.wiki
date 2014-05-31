@@ -13,6 +13,8 @@ Your first step is to compile the [RomSwitcher Recovery](https://github.com/Grar
 You may have to edit the [virtual keys picture](https://github.com/Grarak/android_bootable_recovery/blob/cm-11.0/res/images/virtual_keys.png) to avoid resolution problems. After compiling make a copy of the ramdisk of recovery (out/target/product/<device>/recovery).
 
 Now you have to decide what boot method you want to use.
-* One Kernel
-* Two Kernel
-* Kexec Hardboot
+
+**One Kernel**
+Use one kernel that handles everything. This requires that your kernel supports all ROMs you want to multiboot.
+**Two Kernel**
+**Kexec Hardboot**
