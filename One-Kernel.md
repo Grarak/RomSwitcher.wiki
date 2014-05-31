@@ -19,3 +19,5 @@ You can get x y from /proc/partitions or install [Partition Table](https://play.
 I think the rest of the script is pretty clear. After writing your own **init** script, create a symlink in root path of ramdisk. That symlink should link to /sbin/init. Please create it like this:
 
 > ln -s sbin/init init
+
+Now copy **init.rc** and **default.prop** from recovery ramdisk to **/res/recovery**. For example: https://github.com/Grarak/RomSwitcher-i9500/tree/master/boot.img-ramdisk/res/recovery
