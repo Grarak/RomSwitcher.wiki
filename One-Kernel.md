@@ -21,3 +21,7 @@ I think the rest of the script is pretty clear. After writing your own **init** 
 > ln -s sbin/init init
 
 Now copy **init.rc** and **default.prop** from recovery ramdisk to **/res/recovery**. For example: https://github.com/Grarak/RomSwitcher-i9500/tree/master/boot.img-ramdisk/res/recovery
+
+Copy https://github.com/Grarak/RomSwitcher-i9500/blob/master/boot.img-ramdisk/sbin/ext/mount_partitions.sh and https://github.com/Grarak/RomSwitcher-i9500/blob/master/boot.img-ramdisk/sbin/ext/romswitcher.sh to **/sbin/ext** as well.
+
+The final step is to modify the ramdisk of your ROM. Open the init.*.rc file which mounts the partitions of your device and exec 
