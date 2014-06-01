@@ -35,7 +35,13 @@ Then create a device specific line.
 > installrecovery="1"
 
 * **manualboot** enable manualboot
+
+> manualboot="1"
+
 * @**download** download installation files (a direct download link is required)
+
+> download="\<direct downloadlink>"
+
 * **devnote** tell the users something (it will appear in the installation section)
 * **kexechardboot** use kexec hardboot as boot method (default is **TWO KERNELS**) **DO NOT** use with **ONE KERNEL**
 * **memmin** Required when using kexec hardboot
