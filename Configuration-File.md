@@ -15,4 +15,4 @@ Then create a device specific line.
 * @**roms** define count of ROMs
 * **onekernel** use **ONE KERNEL** method (default is **TWO KERNELS** )
 * **rebootrecovery** enable reboot to recovery
-* ** installrecovery** enable install recovery
+* **installrecovery** enable install recovery
