@@ -7,7 +7,7 @@ You have to create a **devices section**.
 
 Then create a device specific line.
 
->\<ja3g version="2.1" roms="5" onekernel="1" rebootrecovery="1" installrecovery="1" download="\<download link>"/>
+>\<ja3g version="2.1" roms="5" onekernel="1" rebootrecovery="1" installrecovery="1" download="\<download link>" />
 
 @ Required
 * @**ja3g** is the codename of the device (like jfltexx, hammerhead, etc.)
@@ -16,6 +16,7 @@ Then create a device specific line.
 * **onekernel** use **ONE KERNEL** method (default is **TWO KERNELS**)
 * **rebootrecovery** enable reboot to recovery
 * **installrecovery** enable install recovery
+* **manualboot** enable manualboot
 * @**download** download installation files (a direct download link is required)
 * **devnote** tell the users something (it will appear in the installation section)
 * **kexechardboot** use kexec hardboot as boot method (default is **TWO KERNELS**) **DO NOT** use with **ONE KERNEL**
