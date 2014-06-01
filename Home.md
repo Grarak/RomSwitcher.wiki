@@ -6,3 +6,5 @@ It's a simple Tool which allows your Android phone to boot multiple ROMs. I've w
 This tool is for people who don't have much experience with programming.
 
 Download: http://slideme.org/application/romswitcher
+
+Video: https://www.youtube.com/watch?v=cHMDvciN_vg
