@@ -1,15 +1,15 @@
-## Preposition
+### Preposition
 Every device is different, please try to adapt my assignments to your phone.
 This guide is for devices with separated boot and recovery partition!
 
-## Requirement
+### Requirement
 * Basic knowledge in sh/bash
 * Create kernels images **WITHOUT** kitchens
 * How ramdisks work
 * How busybox works
 * Compiling recoveries
 
-## Recovery
+### Recovery
 Your first step is to compile the [RomSwitcher Recovery](https://github.com/Grarak/android_bootable_recovery) for your phone (I would recommend to use CyanogenMod's sources).
 You may have to edit the [virtual keys picture](https://github.com/Grarak/android_bootable_recovery/blob/cm-11.0/res/images/virtual_keys.png) to avoid resolution problems. After compiling make a copy of the ramdisk of recovery (out/target/product/\<device>/recovery).
 
@@ -39,7 +39,7 @@ You made a decision? Then let's start! This guide is for all three methods, but 
 
 **KEXEC HARDBOOT**: zImage must support default ROM and ramdisk must support all ROMs.
 
-## Let's start
+### Let's start
 Make a list of all ROMs you want to support and compare all ramdisks of kernels which are used in those ROM's. Then try to create different folders for all ramdisks which are different to each other. For example: https://github.com/Grarak/RomSwitcher-i9500/tree/master/boot.img-ramdisk/res
 
 As you can see I created different folder for AOSP and SEC ROMs, however, only files which are located in the root of the ramdisk belong in those folders.
