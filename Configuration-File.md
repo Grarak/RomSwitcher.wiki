@@ -33,6 +33,7 @@ Then create a device specific line.
 * **installrecovery** enable install recovery
 
 > installrecovery="1"
+
 * **manualboot** enable manualboot
 * @**download** download installation files (a direct download link is required)
 * **devnote** tell the users something (it will appear in the installation section)
