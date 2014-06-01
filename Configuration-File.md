@@ -7,7 +7,7 @@ You have to create a **devices section**.
 
 Then create a device specific line.
 
-\<ja3g version="2.1" roms="5" onekernel="1" rebootrecovery="1" installrecovery="1" download="https://github.com/Grarak/grarak.github.io/blob/master/romswitcher/i9500/rs_2.1.zip?raw=true"/\>
+>\<ja3g version="2.1" roms="5" onekernel="1" rebootrecovery="1" installrecovery="1" download="https://github.com/Grarak/grarak.github.io/blob/master/romswitcher/i9500/rs_2.1.zip?raw=true"/\>
 
 @ Required
 * @**ja3g** is the codename of the device (like jfltexx, hammerhead, etc.)
