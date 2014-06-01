@@ -19,3 +19,5 @@ Then create a device specific line.
 * @**download** download installation files (a direct download link is required)
 * **devnote** tell the users something (it will appear in the installation section)
 * **kexechardboot** use kexec hardboot as boot method (default is **TWO KERNELS**) **DO NOT** use with **ONE KERNEL**
+* **kernelbase** (only for kexec hardboot) after choosing a kernel for a ROM, RomSwitcher will compare base of the selected kernel to make sure it's compatible.
+* **dtb** (only for kexec hardboot) devices
