@@ -99,3 +99,4 @@ The final step is to modify the ramdisk of your ROM. Open the init.*.rc file (us
 Actually that's it.
 
 Now testing it. Download the RomSwitcher app and edit the configuration file (/sdcard/romswitcher/configuration.xml) for your device.
+See here how to edit that file: https://github.com/Grarak/RomSwitcher/wiki/Configuration-File
