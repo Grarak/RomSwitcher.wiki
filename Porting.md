@@ -34,4 +34,6 @@ You made a decision? Then let's start! This guide is for all three methods, but 
 
 **ONE KERNEL**: zImage and ramdisk, both must support all ROMs.
 
-**TWO KERNELS**: zImage and ramdisk, both must support all separated ROMs (ROM 2, ROM 3, ROM 4, etc.)
+**TWO KERNELS**: zImage and ramdisk, both must support all separated ROMs (ROM 2, ROM 3, ROM 4, etc.).
+
+**KEXEC HARDBOOT**: zImage must support default ROM and ramdisk must support all ROMs.
