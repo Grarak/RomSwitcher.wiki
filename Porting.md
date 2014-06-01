@@ -1,5 +1,6 @@
 ## Preposition
 Every device is different, please try to adapt my assignments to your phone.
+This guide is for devices with separated boot and recovery partition!
 
 ## Requirement
 * Basic knowledge in sh/bash
