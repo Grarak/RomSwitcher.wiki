@@ -14,7 +14,7 @@ You may have to edit the [virtual keys picture](https://github.com/Grarak/androi
 
 TIP: You can decide you many ROMs you want. Default is 5.
 
-> #define ROMS 5
+> \#define ROMS 5
 
 Now you have to decide what boot method you want to use.
 
