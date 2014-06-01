@@ -56,6 +56,16 @@ The first line of this script is to define the busybox location which is /sbin/b
 
 You can get x y from /proc/partitions or install [Partition Table](https://play.google.com/store/apps/details?id=com.cls.partition)
 
+The next line which could confuse you is this:
+
+> if grep -q bootmode=2 /proc/cmdline || [ -e /data/media/rebootrs ]; then
+> rm -f /data/media/rebootrs
+	mv -f /res/etc /
+	mv -f /res/aosp44/* /
+	mv -f /res/recovery/* /
+	out
+fi
+
 I think the rest of the script is pretty clear. After writing your own **init** script, create a symlink in root path of ramdisk. That symlink should link to /sbin/init. Please create it like this:
 
 > ln -s sbin/init init
