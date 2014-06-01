@@ -16,3 +16,6 @@ Then create a device specific line.
 * **onekernel** use **ONE KERNEL** method (default is **TWO KERNELS** )
 * **rebootrecovery** enable reboot to recovery
 * **installrecovery** enable install recovery
+* @**download** download installation files (a direct download link is required)
+* **devnote** tell the users something (it will appear in the installation section)
+* **
