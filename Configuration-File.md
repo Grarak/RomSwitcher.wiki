@@ -9,7 +9,7 @@ Then create a device specific line.
 
 >\<ja3g version="2.1" roms="5" onekernel="1" rebootrecovery="1" installrecovery="1" download="\<download link>" />
 
-@ Required
+@ == Required
 * @**\<ja3g** is the codename of the device (like jfltexx, hammerhead, etc.)
 
 > \<ja3g >
