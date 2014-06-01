@@ -47,6 +47,17 @@ Then create a device specific line.
 > devnote="This is a test\nAlso next line is supported"
 
 * **kexechardboot** use kexec hardboot as boot method (default is **TWO KERNELS**) **DO NOT** use with **ONE KERNEL**
+
+> kexechardboot="1"
+
 * **memmin** Required when using kexec hardboot
+
+> memmin="0x85000000"
+
 * **kernelbase** (only for kexec hardboot) after choosing a kernel for a ROM, RomSwitcher will compare base of the selected kernel to make sure it's compatible.
+
+> kernelbase="0x80200000"
+
 * **dtb** (only for kexec hardboot) use dtb for kexec hardboot
+
+> dtb="1"
