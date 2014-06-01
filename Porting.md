@@ -113,4 +113,4 @@ Rename your boot.img to second.img and create a version too, then compress both 
 **KEXEC HARDBOOT**
 Same as **TWO KERNELS** just don't rename your boot.img.
 
-Upload your ZIP file and send me a pull on Github.
+Upload your ZIP file and send me a pull request on Github.
