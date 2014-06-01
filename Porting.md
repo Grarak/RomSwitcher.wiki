@@ -59,12 +59,18 @@ You can get x y from /proc/partitions or install [Partition Table](https://play.
 The next line which could confuse you is this:
 
 > if grep -q bootmode=2 /proc/cmdline || [ -e /data/media/rebootrs ]; then
+
 > rm -f /data/media/rebootrs
-	mv -f /res/etc /
-	mv -f /res/aosp44/* /
-	mv -f /res/recovery/* /
-	out
-fi
+
+>	mv -f /res/etc /
+
+>	mv -f /res/aosp44/* /
+
+>	mv -f /res/recovery/* /
+
+>	out
+
+>fi
 
 I think the rest of the script is pretty clear. After writing your own **init** script, create a symlink in root path of ramdisk. That symlink should link to /sbin/init. Please create it like this:
 
