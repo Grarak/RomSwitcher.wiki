@@ -98,7 +98,4 @@ The final step is to modify the ramdisk of your ROM. Open the init.*.rc file (us
 
 Actually that's it.
 
-You can test it by editing **/data/media/.rom**.
-
-ROM 2
-> echo 2 > /data/media/.rom
+Now testing it. Download the RomSwitcher app and edit the configuration (/sdcard/romswitcher/configuration.xml) file for your device.
