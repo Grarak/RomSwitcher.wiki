@@ -9,7 +9,7 @@ Download: http://slideme.org/application/romswitcher
 
 Video: https://www.youtube.com/watch?v=cHMDvciN_vg
 
-## Features
+### Features
 
 Easy install mutiple roms through CWM based recovery
 App Sharing between roms
