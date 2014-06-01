@@ -43,6 +43,9 @@ Then create a device specific line.
 > download="\<direct downloadlink>"
 
 * **devnote** tell the users something (it will appear in the installation section)
+
+> devnote="This is a test\nAlso next line is supported"
+
 * **kexechardboot** use kexec hardboot as boot method (default is **TWO KERNELS**) **DO NOT** use with **ONE KERNEL**
 * **memmin** Required when using kexec hardboot
 * **kernelbase** (only for kexec hardboot) after choosing a kernel for a ROM, RomSwitcher will compare base of the selected kernel to make sure it's compatible.
