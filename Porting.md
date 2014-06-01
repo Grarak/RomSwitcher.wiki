@@ -58,19 +58,27 @@ You can get x y from /proc/partitions or install [Partition Table](https://play.
 
 The next line which could confuse you is this:
 
-> if grep -q bootmode=2 /proc/cmdline || [ -e /data/media/rebootrs ]; then
+> **if grep -q bootmode=2 /proc/cmdline || [ -e /data/media/rebootrs ]; then**
 
 > rm -f /data/media/rebootrs
 
->	mv -f /res/etc /
+> mv -f /res/etc /
 
->	mv -f /res/aosp44/* /
+> mv -f /res/aosp44/* /
 
->	mv -f /res/recovery/* /
+> mv -f /res/recovery/* /
 
->	out
+> out
 
->fi
+> fi
+
+RomSwitcher will use you kernel image to overwrite the recovery partition, but we have to know when the device wants to boot to recovery, otherwise it will boot up normally. Usually every device define in cmdline a flag which indicate to boot to recovery. In my case it's **bootmode=2**, however, it's different in specific SoCs. For example:
+
+**Exynos**: bootmode=2
+
+**Snapdragon**: androidboot.boot_recovery=1
+
+Nexus devices doesn't support that, so we can only reboot to recovery without overwriting the recovery partition. **[ -e /data/media/rebootrs ]**
 
 I think the rest of the script is pretty clear. After writing your own **init** script, create a symlink in root path of ramdisk. That symlink should link to /sbin/init. Please create it like this:
 
