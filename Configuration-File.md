@@ -11,15 +11,28 @@ Then create a device specific line.
 
 @ Required
 * @**\<ja3g** is the codename of the device (like jfltexx, hammerhead, etc.)
-Example:
 
 > \<ja3g >
 
 * **version** I guess this explain itself
+
+> version="2.10beta"
+
 * @**roms** define count of ROMs
+
+> roms="100"
+
 * **onekernel** use **ONE KERNEL** method (default is **TWO KERNELS**)
+
+> onekernel="1"
+
 * **rebootrecovery** enable reboot to recovery
+
+> rebootrecovery="1"
+
 * **installrecovery** enable install recovery
+
+> installrecovery="1"
 * **manualboot** enable manualboot
 * @**download** download installation files (a direct download link is required)
 * **devnote** tell the users something (it will appear in the installation section)
