@@ -100,3 +100,14 @@ Actually that's it.
 
 Now testing it. Download the RomSwitcher app and edit the configuration file (/sdcard/romswitcher/configuration.xml) for your device.
 See here how to edit that file: https://github.com/Grarak/RomSwitcher/wiki/Configuration-File
+
+After you setted up the configuration file and everything is working, packing your kernels.
+
+**ONE KERNEL**
+Just compress your boot.img as a zip and create a version file in /sbin/version. This will define the current version of your mod.
+
+**TWO KERNELS**
+Rename your boot.img to second.img and create a version too, then compress both into a zip.
+
+**KEXEC HARDBOOT**
+Same as **TWO KERNELS** just don't rename your boot.img.
