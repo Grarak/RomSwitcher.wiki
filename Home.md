@@ -9,17 +9,17 @@ Download: http://slideme.org/application/romswitcher
 
 Video: https://www.youtube.com/watch?v=cHMDvciN_vg
 
-Features
+## Features
 
 Easy install mutiple roms through CWM based recovery
 App Sharing between roms
 Manual Boot
 Key Selection
 
-Explanation of the features
+### Explanation of the features
 
-App Sharing
+### App Sharing
 This feature will create a symlink of /data/app folder between the 1st and 2nd ROM. That means all apps in the default ROM will be in the 2nd ROM too without to waste more space.
 
-Manual Boot
+### Manual Boot
 After the kernel loaded the phone will load Manual Boot. Basically it is just a modded CWM Recovery. If you select a ROM it will write the ROM number to /data/media/.rom and reboot your phone.
