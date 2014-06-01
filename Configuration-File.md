@@ -13,9 +13,9 @@ Then create a device specific line.
 * @**ja3g** is the codename of the device (like jfltexx, hammerhead, etc.)
 * **version** I guess this explain itself
 * @**roms** define count of ROMs
-* **onekernel** use **ONE KERNEL** method (default is **TWO KERNELS** )
+* **onekernel** use **ONE KERNEL** method (default is **TWO KERNELS**)
 * **rebootrecovery** enable reboot to recovery
 * **installrecovery** enable install recovery
 * @**download** download installation files (a direct download link is required)
 * **devnote** tell the users something (it will appear in the installation section)
-* **
+* **kexechardboot** use kexec hardboot as boot method (default is **TWO KERNELS**) **DO NOT** use with **ONE KERNEL**
