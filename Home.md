@@ -17,6 +17,7 @@ Manual Boot
 Key Selection
 
 ### Explanation of the features
+_Features are devices specific!_
 
 **App Sharing**
 
@@ -25,3 +26,11 @@ This feature will create a symlink of /data/app folder between the 1st and 2nd R
 **Manual Boot**
 
 After the kernel loaded the phone will load Manual Boot. Basically it is just a modded CWM Recovery. If you select a ROM it will write the ROM number to /data/media/.rom and reboot your phone.
+
+**Reboot to Recovery**
+
+Use RomSwitcher Recovery without to overwriting the recovery partition.
+
+**Install Recovery**
+
+Install RomSwitcher Recovery.
