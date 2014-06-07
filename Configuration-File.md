@@ -42,6 +42,14 @@ Then create a device specific line.
 
 > download="\<direct downloadlink>"
 
+* **bootpartition** define boot partition
+
+> bootpartition="/dev/block/mmcblk0p9"
+
+* **recoverypartition** define recovery partition
+
+> recoverypartition="/dev/block/mmcblk0p10"
+
 * **devnote** tell the users something (it will appear in the installation section)
 
 > devnote="This is a test\nAlso next line is supported"
