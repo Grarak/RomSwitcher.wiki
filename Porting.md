@@ -2,6 +2,9 @@
 Every device is different, please try to adapt my assignments to your phone.
 This guide is for devices with separated boot and recovery partition!
 
+**FOR XPERIA**
+Sony has one partition for boot and recovery. In this case you just have to unpack ramdisk.cpio inside the boot.img and edit it.
+
 ### Requirement
 * Basic knowledge in sh/bash
 * Create kernels images **WITHOUT** kitchens
