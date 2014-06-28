@@ -21,7 +21,7 @@ _Features are devices specific!_
 
 **App Sharing**
 
-This feature will create a symlink of /data/app folder between the 1st and 2nd ROM. That means all apps in the default ROM will be in the 2nd ROM too without to waste more space.
+This feature will create a symlink of /data/app folder between the two ROMs.
 
 **Manual Boot**
 
